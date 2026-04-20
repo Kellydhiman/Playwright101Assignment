@@ -1,0 +1,17 @@
+{
+  "name": "playwright-101-assignment",
+  "version": "1.0.0",
+  "description": "TestMu AI Playwright 101 Certification Assignment",
+  "scripts": {
+    "test": "npx playwright test",
+    "test:chromium": "npx playwright test --project=chromium",
+    "test:firefox": "npx playwright test --project=firefox",
+    "test:parallel": "npx playwright test --workers=2",
+    "report": "npx playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.43.0",
+    "@types/node": "^20.0.0",
+    "typescript": "^5.4.0"
+  }
+}
